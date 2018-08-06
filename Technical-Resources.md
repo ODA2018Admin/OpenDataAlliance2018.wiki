@@ -1,4 +1,3 @@
-# Technical Skills
 
 ## Resources for learning Python
 
